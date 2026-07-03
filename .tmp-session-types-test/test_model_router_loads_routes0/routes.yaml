@@ -1,0 +1,11 @@
+fallback:
+  task: "__default__"
+  provider: "claude"
+  model: "claude-test"
+  reason: "fallback"
+
+routes:
+  - task: "diagnose_content"
+    provider: "deepseek"
+    model: "deepseek-test"
+    reason: "configured route"
